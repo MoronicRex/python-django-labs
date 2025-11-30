@@ -1,0 +1,34 @@
+/* flatpages/static/index.css */
+
+body {
+    background: #1abc9c;                 /* цвет фона страницы */
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333;
+}
+
+table {
+    border-collapse: collapse;           /* схлопываем границы */
+    width: 100%;                         /* таблица на всю ширину */
+}
+
+p, h4 {
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+h4 {
+    font-size: 14px;
+}
+
+ul, ol {
+    margin: 0;
+}
+
+table tr td {
+    padding: 5px;
+}
+
+img {
+    height: 30px;                        /* картинка высотой 30px */
+    width: auto;
+}

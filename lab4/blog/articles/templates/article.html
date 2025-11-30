@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Статья: {{ post.title }}</title>
+</head>
+<body>
+    <h1>{{ post.title }}</h1>
+
+    <p><strong>Автор:</strong> {{ post.author.username }}</p>
+    <p><strong>Дата:</strong> {{ post.created_at }}</p>
+
+    <hr>
+
+    <p>{{ post.text }}</p>
+
+    <p><a href="{% url 'archive' %}">Все записи</a></p>
+</body>
+</html>

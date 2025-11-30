@@ -1,0 +1,86 @@
+/* articles/static/css/article.css */
+
+/* Общие стили для обеих страниц */
+body.archive,
+body.article {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+}
+
+.header img {
+    display: block;
+    width: 318px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Архив всех статей */
+
+.archive {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 20px;
+}
+
+.one-post {
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 15px;
+}
+
+.post-title {
+    margin: 0 0 10px 0;
+}
+
+/* ссылки на заголовки должны быть белыми */
+.post-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.post-title a:hover {
+    text-decoration: underline;
+}
+
+.article-info {
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+/* Автор слева, дата справа */
+.article-author {
+    width: 50%;
+    float: left;
+}
+
+.article-created-date {
+    text-align: right;
+}
+
+.article-text {
+    margin: 0 0 10px 0;
+}
+
+/* Страница одной статьи */
+
+.article-container {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 20px;
+}
+
+.article-title {
+    margin-top: 0;
+}
+
+.article-body p {
+    margin-top: 10px;
+}
+
+.back-link a {
+    color: #ffffff;
+}

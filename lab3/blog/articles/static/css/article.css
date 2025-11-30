@@ -1,0 +1,50 @@
+/* articles/static/css/article.css */
+
+body.archive {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+}
+
+.header img {
+    display: block;
+    width: 318px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.archive {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 20px;
+}
+
+.one-post {
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 15px;
+}
+
+.post-title {
+    margin: 0 0 10px 0;
+}
+
+.article-info {
+    overflow: hidden; /* для плавающих блоков */
+    margin-bottom: 10px;
+}
+
+.article-author {
+    float: left;
+    width: 50%;
+}
+
+.article-created-date {
+    text-align: right;
+}
+
+.article-text {
+    margin: 0;
+}
